@@ -276,7 +276,7 @@ fn main() -> Result<(), std::io::Error> {
             };
 
 
-            println!("typedef struct struct_0 {{");
+            println!("typedef struct astruct {{");
             define_struct(&items);
             println!("}} astruct;");
             println!();
