@@ -1,0 +1,8 @@
+[package]
+name = "struct-unpack"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+byteorder = { version = "1.5.0", features = ["i128"] }
+lexopt = "0.3.1"
