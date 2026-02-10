@@ -462,10 +462,10 @@ fn unpack_data(
                         String::from_utf8(escaped).unwrap()
                     })
                     .collect::<Vec<_>>()
-                    .join(", ");
+                    .join("', '");
                 match *n {
-                    1 => println!("\t\t{},", chars),
-                    _ => println!("\t\t{{{}}},", chars),
+                    1 => println!("\t\t'{}',", chars),
+                    _ => println!("\t\t{{'{}'}},", chars),
                 };
             }
             ParseItem::Sbyte(n) => {
